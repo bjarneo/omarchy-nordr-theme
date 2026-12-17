@@ -30,4 +30,6 @@ To select the next landscape, run `omarchy theme bg next`.
 
 If intros are off, run `omarchy theme bg intro enable`. Intros also require Hyprland animations.
 
-![Nordr desktop preview](preview.png)
+## Workspace 6
+
+[![Nordr on workspace 6 with btop on the left and the Nord palette, system stats and Cliamp on the right](preview.png)](preview.png)
